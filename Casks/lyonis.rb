@@ -1,6 +1,6 @@
 cask "lyonis" do
-  version "0.4.28"
-  sha256 "7f0aadfa26c2baa2d304c27e5ee044cbbdd85c56e8a5d35dae5588010d905da3"
+  version "0.4.29"
+  sha256 "22a7fcdd1618ba6d75c3706d38f8893f1244955c88f1b0a58c6a8a1e9d9db49e"
 
   url "https://downloads.cephalon.dev/lyonis/#{version}/Lyonis-#{version}-arm64.zip"
   name "Lyonis"
